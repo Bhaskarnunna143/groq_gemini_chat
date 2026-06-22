@@ -221,7 +221,7 @@ async function start() {
     } catch (err) {
       // Clear line and log critical failure
       process.stdout.write("\r\x1b[K"); 
-      console.log(colors.bold(colors.red(`\nError: ${err.message}\n`));
+      console.log(colors.bold(colors.red(`\nError: ${err.message}\n`)));
     }
   }
 
